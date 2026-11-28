@@ -1,0 +1,503 @@
+{
+  "format": "fm1-control-map",
+  "version": 1,
+  "name": "Melodrum",
+  "firmware": "v1.5",
+  "description": "Generative drums + melody firmware for the M-Vave FM-1. Drums from a Grids-style map, melody from four generators, one mono synth voice.",
+  "pages": [
+    {
+      "id": "global",
+      "name": "Global",
+      "description": "Always on — these work the same on every page."
+    },
+    {
+      "id": "main",
+      "name": "MAIN",
+      "description": "Perform — the piano-roll home page."
+    },
+    {
+      "id": "drum",
+      "name": "DRUM",
+      "description": "The Grids map. ENV cycles three knob banks: MAP, MIX, SOUND."
+    },
+    {
+      "id": "step",
+      "name": "STEP",
+      "description": "XOX patterns. A channel with any step set replaces DrumMap for that part (the 16 steps loop twice per 32-step cycle); clear all its steps and DrumMap takes over again. The hat always stays on DrumMap."
+    },
+    {
+      "id": "gen",
+      "name": "GEN",
+      "description": "Generators. The four knobs sit on the same grid for every generator: MANY · LONG · FLAVOUR · WIDE — how many notes, how long, what flavour, how wide."
+    },
+    {
+      "id": "synth",
+      "name": "SYNTH",
+      "description": "The mono voice. ENV cycles two knob banks: FILTER and AMP ENV. Every kick sidechain-ducks this voice."
+    },
+    {
+      "id": "sys",
+      "name": "SYS",
+      "description": "Setup. Knobs are direction-aware: clockwise = EXT / ON, anticlockwise = INT / OFF."
+    }
+  ],
+  "assignments": {
+    "global": {
+      "btn.play": {
+        "label": "Start / stop",
+        "fn": "Start or stop playback. PLAY lights while playing.",
+        "notes": "In EXT clock mode it arms and waits for clock."
+      },
+      "btn.edit": {
+        "label": "Next page",
+        "fn": "Cycle to the next page: MAIN → DRUM → STEP → GEN → SYNTH → SYS."
+      },
+      "btn.home": {
+        "label": "Back to MAIN",
+        "fn": "Return to the MAIN page.",
+        "notes": "HOME on MAIN opens the on-device cheat sheet."
+      },
+      "enc.select": {
+        "label": "Melody generator",
+        "fn": "Choose the melody generator: Random · Markov · Euclidean · Contour."
+      },
+      "enc.presets": {
+        "label": "Scale",
+        "fn": "Choose the scale — 12 to choose from."
+      },
+      "btn.seq": {
+        "label": "Next seed",
+        "fn": "Advance to the next seed.",
+        "notes": "Same seed, same tune."
+      },
+      "btn.rec": {
+        "label": "Random seed",
+        "fn": "Jump to a random seed."
+      },
+      "btn.octminus": {
+        "label": "Octave shift −",
+        "fn": "SHIFT the octave window down."
+      },
+      "btn.octplus": {
+        "label": "Octave shift +",
+        "fn": "SHIFT the octave window up."
+      },
+      "btn.globle": {
+        "label": "BLE MIDI",
+        "fn": "BLE MIDI on / off."
+      },
+      "btn.save": {
+        "label": "Save settings",
+        "fn": "Save settings now.",
+        "notes": "Settings also autosave ~2 seconds after the last change, and load again on boot."
+      },
+      "knob.master": {
+        "label": "Volume",
+        "fn": "Master volume.",
+        "notes": "Every key and button glows dimly; selected things light up fully."
+      },
+      "btn.fx": {
+        "label": "Reserved",
+        "fn": "Reserved — effects are coming; the button does nothing yet."
+      },
+      "btn.lfo": {
+        "label": "Reserved",
+        "fn": "Reserved — modulation is coming; the button does nothing yet."
+      },
+      "btn.arp": {
+        "label": "STEP page",
+        "fn": "Open the STEP page from anywhere.",
+        "notes": "ARP lights while you're on the STEP page."
+      },
+      "key.b1": {
+        "label": "Mute kick",
+        "fn": "F♯3 — mute the kick. Works during playback; the LED stays lit while muted, and the state is saved."
+      },
+      "key.b2": {
+        "label": "Mute snare",
+        "fn": "G♯3 — mute the snare. Works during playback; the LED stays lit while muted, and the state is saved."
+      },
+      "key.b3": {
+        "label": "Mute hat",
+        "fn": "A♯3 — mute the hat. Works during playback; the LED stays lit while muted, and the state is saved."
+      }
+    },
+    "main": {
+      "knob.k1": {
+        "label": "Density",
+        "fn": "Melody density."
+      },
+      "knob.k2": {
+        "label": "DrumMap X",
+        "fn": "Move across the DrumMap (X axis)."
+      },
+      "knob.k3": {
+        "label": "DrumMap Y",
+        "fn": "Move across the DrumMap (Y axis)."
+      },
+      "knob.k4": {
+        "label": "Tempo",
+        "fn": "Tempo, 40–240 BPM."
+      },
+      "enc.algorithm": {
+        "label": "Swing",
+        "fn": "Swing — odd 16ths play late; the melody swings too, one shared grid."
+      },
+      "key.w1": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w2": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w3": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w4": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w5": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w6": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w7": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w8": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w9": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w10": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w11": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w12": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w13": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w14": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w15": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.w16": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.b1": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.b2": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.b3": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.b4": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.b5": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.b6": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.b7": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.b8": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.b9": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.b10": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      },
+      "key.b11": {
+        "label": "Play note",
+        "fn": "Play notes out over the sequence.",
+        "notes": "Stopped, the bottom octave also sets the root."
+      }
+    },
+    "drum": {
+      "btn.env": {
+        "label": "Cycle knob bank",
+        "fn": "Cycle the K1–K4 banks: MAP → MIX → SOUND."
+      },
+      "knob.k1": {
+        "label": "Fill A",
+        "fn": "MAP bank: Fill A · MIX bank: Kick level · SOUND bank: Kick tune.",
+        "notes": "ENV cycles the banks. In the MIX bank, level 0 mutes the part, MIDI included."
+      },
+      "knob.k2": {
+        "label": "Fill B",
+        "fn": "MAP bank: Fill B · MIX bank: Snare level · SOUND bank: Kick decay.",
+        "notes": "ENV cycles the banks."
+      },
+      "knob.k3": {
+        "label": "Chaos",
+        "fn": "MAP bank: Chaos · MIX bank: Hat level · SOUND bank: Snare decay.",
+        "notes": "ENV cycles the banks."
+      },
+      "knob.k4": {
+        "label": "Pattern set",
+        "fn": "MAP bank: Pattern set (Grids 2 / classic) · MIX bank: Accent velocity · SOUND bank: Hat decay.",
+        "notes": "ENV cycles the banks. SOUND bank values apply to the on-device voices."
+      },
+      "btn.sel": {
+        "label": "Channel A part",
+        "fn": "Cycle channel A's part: kick / snare / hat.",
+        "notes": "Channel B's part is set on the STEP page."
+      },
+      "enc.algorithm": {
+        "label": "Swing",
+        "fn": "Swing — odd 16ths play late; the melody swings too, one shared grid."
+      }
+    },
+    "step": {
+      "btn.sel": {
+        "label": "Flip channel",
+        "fn": "Flip the edited channel: kick ↔ snare."
+      },
+      "btn.arp": {
+        "label": "Channel B part",
+        "fn": "Cycle DrumMap channel B's part: kick / snare / hat / accent."
+      },
+      "knob.k1": {
+        "label": "Kick level",
+        "fn": "Kick level for the edited parts."
+      },
+      "knob.k2": {
+        "label": "Snare level",
+        "fn": "Snare level."
+      },
+      "knob.k3": {
+        "label": "Hat level",
+        "fn": "Hat level."
+      },
+      "knob.k4": {
+        "label": "Accent velocity",
+        "fn": "Velocity of accented steps."
+      },
+      "enc.algorithm": {
+        "label": "Swing",
+        "fn": "Swing — odd 16ths play late; the melody swings too, one shared grid."
+      },
+      "key.w1": {
+        "label": "Step 1",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w2": {
+        "label": "Step 2",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w3": {
+        "label": "Step 3",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w4": {
+        "label": "Step 4",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w5": {
+        "label": "Step 5",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w6": {
+        "label": "Step 6",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w7": {
+        "label": "Step 7",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w8": {
+        "label": "Step 8",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w9": {
+        "label": "Step 9",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w10": {
+        "label": "Step 10",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w11": {
+        "label": "Step 11",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w12": {
+        "label": "Step 12",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w13": {
+        "label": "Step 13",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w14": {
+        "label": "Step 14",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w15": {
+        "label": "Step 15",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      },
+      "key.w16": {
+        "label": "Step 16",
+        "fn": "Cycle this step: off → on → accent → off.",
+        "notes": "Key LEDs mirror the pattern; steps 1, 5, 9, 13 are marked on screen."
+      }
+    },
+    "gen": {
+      "knob.k1": {
+        "label": "MANY",
+        "fn": "How many notes. Random: Density · Markov: Density · Euclidean: Pulses · Contour: Density."
+      },
+      "knob.k2": {
+        "label": "LONG",
+        "fn": "How long. Random: Gate · Markov: Gate · Euclidean: Steps · Contour: Gate."
+      },
+      "knob.k3": {
+        "label": "FLAVOUR",
+        "fn": "What flavour. Random: Velocity · Markov: Source · Euclidean: Rotate · Contour: Direction."
+      },
+      "knob.k4": {
+        "label": "WIDE",
+        "fn": "How wide. Random: Width · Markov: Order 1–3 · Euclidean: Pitch mode · Contour: Octaves."
+      },
+      "btn.sel": {
+        "label": "Cycle generator",
+        "fn": "Cycle the generator (same as the SELECT encoder)."
+      },
+      "enc.algorithm": {
+        "label": "Octave WIDTH",
+        "fn": "How wide the melody ranges.",
+        "notes": "OCT ± SHIFTs that window."
+      }
+    },
+    "synth": {
+      "btn.env": {
+        "label": "Cycle knob bank",
+        "fn": "Cycle the K1–K4 banks: FILTER → AMP ENV."
+      },
+      "knob.k1": {
+        "label": "Cutoff / Attack",
+        "fn": "FILTER bank: Cutoff · AMP ENV bank: Attack."
+      },
+      "knob.k2": {
+        "label": "Resonance / Decay",
+        "fn": "FILTER bank: Resonance · AMP ENV bank: Decay."
+      },
+      "knob.k3": {
+        "label": "Filter-env / Sustain",
+        "fn": "FILTER bank: Filter-env amount · AMP ENV bank: Sustain."
+      },
+      "knob.k4": {
+        "label": "Env decay / Release",
+        "fn": "FILTER bank: Filter-env decay · AMP ENV bank: Release."
+      },
+      "enc.algorithm": {
+        "label": "Waveform",
+        "fn": "Waveform: sine · triangle · saw · square."
+      }
+    },
+    "sys": {
+      "knob.k1": {
+        "label": "Clock",
+        "fn": "Clock source: own tempo (INT) or follow MIDI clock in (EXT).",
+        "notes": "Direction-aware: clockwise = EXT, anticlockwise = INT."
+      },
+      "knob.k2": {
+        "label": "Melody length",
+        "fn": "Melody length: 4 / 8 / 16 beats.",
+        "notes": "Drums always loop 32 steps."
+      },
+      "knob.k3": {
+        "label": "Sync out",
+        "fn": "Send clock + transport over USB.",
+        "notes": "Direction-aware: clockwise = ON, anticlockwise = OFF."
+      },
+      "knob.k4": {
+        "label": "Notes in",
+        "fn": "MIDI notes pass through.",
+        "notes": "Stopped, an incoming note also sets the root."
+      }
+    }
+  }
+}
