@@ -8,36 +8,43 @@
     {
       "id": "global",
       "name": "Global",
+      "via": "",
       "description": "Always on — these work the same on every page."
     },
     {
       "id": "main",
       "name": "MAIN",
+      "via": "btn.home",
       "description": "Perform — the piano-roll home page."
     },
     {
       "id": "drum",
       "name": "DRUM",
+      "via": "btn.edit",
       "description": "The Grids map. ENV cycles three knob banks: MAP, MIX, SOUND."
     },
     {
       "id": "step",
       "name": "STEP",
+      "via": "btn.arp",
       "description": "XOX patterns. A channel with any step set replaces DrumMap for that part (the 16 steps loop twice per 32-step cycle); clear all its steps and DrumMap takes over again. The hat always stays on DrumMap."
     },
     {
       "id": "gen",
       "name": "GEN",
+      "via": "btn.edit",
       "description": "Generators. The four knobs sit on the same grid for every generator: MANY · LONG · FLAVOUR · WIDE — how many notes, how long, what flavour, how wide."
     },
     {
       "id": "synth",
       "name": "SYNTH",
+      "via": "btn.edit",
       "description": "The mono voice. ENV cycles two knob banks: FILTER and AMP ENV. Every kick sidechain-ducks this voice."
     },
     {
       "id": "sys",
       "name": "SYS",
+      "via": "btn.edit",
       "description": "Setup. Knobs are direction-aware: clockwise = EXT / ON, anticlockwise = INT / OFF."
     }
   ],
