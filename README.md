@@ -48,12 +48,31 @@ preloaded:
   visit loads it automatically; or
 - Link with a query parameter: `index.html?map=path/to/your-map.json`.
 
-## Example
+## Examples
 
 [`examples/melodrum-v1.5.json`](examples/melodrum-v1.5.json) is the complete
 control map for [Melodrum](https://github.com/yakovkhalinsky/melodrum-fm1)
 v1.5 (96 assignments across 7 pages) — the same map the app ships as its
 built-in demo. Load it, or use it as a template for your own firmware.
+
+Five more examples are transcribed from the public documentation of the
+most-installed firmwares on [The Firmware Hub](https://thefirmwarehub.com)
+(installs from the hub catalogue, 28 Nov 2026). Each link opens the live
+mapper with that map loaded:
+
+| Firmware | Author | Version | Installs | Assignments | Map |
+|----------|--------|---------|----------|-------------|-----|
+| SLOOP | isod89 | 2.8.5 | 15,907 | 463 across 56 pages | [sloop.json](examples/sloop.json) · [open in the mapper](https://yakov.khalinsky.com/fm-1-control-mapper/?map=examples/sloop.json) |
+| Skiff | illuminus5 | 2.7.2 | 8,158 | 350 across 42 pages | [skiff.json](examples/skiff.json) · [open in the mapper](https://yakov.khalinsky.com/fm-1-control-mapper/?map=examples/skiff.json) |
+| Felucca | Leo Kuroshita (Hügelton) | 1.8.4 | 5,756 | 150 across 19 pages | [felucca.json](examples/felucca.json) · [open in the mapper](https://yakov.khalinsky.com/fm-1-control-mapper/?map=examples/felucca.json) |
+| AMB-1 | Charles Vestal | 1.3.2 | 4,820 | 65 across 8 pages | [amb-1.json](examples/amb-1.json) · [open in the mapper](https://yakov.khalinsky.com/fm-1-control-mapper/?map=examples/amb-1.json) |
+| FMini-1 | Ruppert | 2.6.0 | 4,355 | 100 across 17 pages | [fmini-1.json](examples/fmini-1.json) · [open in the mapper](https://yakov.khalinsky.com/fm-1-control-mapper/?map=examples/fmini-1.json) |
+
+These five are documentation transcriptions, not official maps: only
+behaviour stated in each firmware's own guide/manual is mapped, so
+undocumented controls are left free and a few entries carry notes where
+the source docs are ambiguous. Corrections from the firmware authors are
+very welcome.
 
 ## The JSON format
 

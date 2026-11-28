@@ -1,0 +1,771 @@
+{
+ "assignments": {
+  "automation": {
+   "btn.edit": {
+    "fn": "Delete a row.",
+    "label": "Delete row"
+   },
+   "knob.k3": {
+    "fn": "Change a record's parameter (documented via the 1.6 release notes).",
+    "label": "Parameter"
+   },
+   "knob.k4": {
+    "fn": "Set a note step's velocity (1–127) in the + ADD VEL list.",
+    "label": "VEL"
+   }
+  },
+  "clock": {
+   "knob.k1": {
+    "fn": "Tempo. Documented as one of the tempo routes (with GLO + SELECT and GLO's TAP) when SELECT is set to something other than BPM.",
+    "label": "BPM"
+   }
+  },
+  "detail": {
+   "btn.edit": {
+    "fn": "Reset the cursor step's four values (CHANCE back to 100%, etc.).",
+    "label": "Reset step"
+   },
+   "enc.presets": {
+    "fn": "Walk the steps (move the cursor).",
+    "label": "Step cursor"
+   },
+   "key.b1": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.b10": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.b11": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.b2": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.b3": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.b4": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.b5": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.b6": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.b7": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.b8": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.b9": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w1": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w10": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w11": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w12": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w13": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w14": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w15": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w16": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w2": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w3": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w4": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w5": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w6": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w7": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w8": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "key.w9": {
+    "fn": "Pick a step on a DRUM track.",
+    "label": "Pick step"
+   },
+   "knob.k1": {
+    "fn": "The cursor step's probability; turning past 100% enters the conditions (1:2 … 4:4, FILL, !FILL). A step has a chance or a condition, not both.",
+    "label": "Chance"
+   },
+   "knob.k2": {
+    "fn": "Ratchets: the step plays 2, 3 or 4 times in its length.",
+    "label": "Ratch"
+   },
+   "knob.k3": {
+    "fn": "Timing offset in 1/16-step units, from half a step early to 7/16 late.",
+    "label": "Nudge"
+   },
+   "knob.k4": {
+    "fn": "The cursor step's velocity.",
+    "label": "Vel"
+   }
+  },
+  "edit-filter": {
+   "knob.k1": {
+    "fn": "Filter type: LP / BP / HP (ANALOG tracks).",
+    "label": "Type"
+   },
+   "knob.k2": {
+    "fn": "Filter cutoff (ANALOG tracks).",
+    "label": "Cut"
+   },
+   "knob.k3": {
+    "fn": "Filter resonance (ANALOG tracks).",
+    "label": "Res"
+   },
+   "knob.k4": {
+    "fn": "Filter keyboard tracking (ANALOG tracks).",
+    "label": "Ktr"
+   }
+  },
+  "edit-layer": {
+   "key.b1": {
+    "fn": "Mute/unmute the KICK lane (DRUM tracks). Lane mutes are for live play: never saved, not recorded, not undone; OCT− in the layer restores them as they were when it opened.",
+    "label": "Mute KICK"
+   },
+   "key.b2": {
+    "fn": "Mute/unmute the SNARE lane (DRUM tracks).",
+    "label": "Mute SNARE"
+   },
+   "key.b3": {
+    "fn": "Mute/unmute the CLAP lane (DRUM tracks).",
+    "label": "Mute CLAP"
+   },
+   "key.b4": {
+    "fn": "Mute/unmute the HATCL lane (DRUM tracks).",
+    "label": "Mute HATCL"
+   },
+   "key.b5": {
+    "fn": "Mute/unmute the HATOP lane (DRUM tracks).",
+    "label": "Mute HATOP"
+   },
+   "key.b6": {
+    "fn": "Mute/unmute the TOM lane (DRUM tracks).",
+    "label": "Mute TOM"
+   },
+   "key.b7": {
+    "fn": "Mute/unmute the RIM lane (DRUM tracks).",
+    "label": "Mute RIM"
+   },
+   "key.b8": {
+    "fn": "Mute/unmute the BELL lane (DRUM tracks).",
+    "label": "Mute BELL"
+   },
+   "key.w15": {
+    "fn": "CLEAN INIT (documented in the EDIT layer, after the INIT key).",
+    "label": "Clean Init",
+    "notes": "Pitch F5. The INIT key it follows is not named in the wiki text."
+   }
+  },
+  "env-dest": {
+   "knob.k4": {
+    "fn": "ENV SYNC: makes ENV's attack, decay and release note values of the tempo (1/64T to 4 bars, dotted and triplets) instead of milliseconds.",
+    "label": "ESync"
+   }
+  },
+  "fx-layer": {
+   "key.w13": {
+    "fn": "REV THROW: every track's reverb send full while held.",
+    "label": "Rev Throw",
+    "notes": "Pitch D5."
+   },
+   "key.w14": {
+    "fn": "ECHO THROW: delay send full while held, and delay feedback lifted to 70% if lower.",
+    "label": "Echo Throw",
+    "notes": "Pitch E5."
+   }
+  },
+  "glo-layer": {
+   "key.w6": {
+    "fn": "Start MIDI LEARN: turn the FM-1 knob of a parameter, then move a controller knob/fader to bind that CC (up to 16, kept with settings).",
+    "label": "MIDI Learn",
+    "notes": "Pitch D4. OCT− clears the picked parameter's CC; OCT+ ends learn."
+   },
+   "key.w7": {
+    "fn": "FILL: FILL conditional steps play only while held, and !FILL steps rest.",
+    "label": "Fill",
+    "notes": "Pitch E4."
+   }
+  },
+  "global": {
+   "btn.octminus": {
+    "fn": "Shift the keys down by full octaves. On action pages and in dialogs, goes back/cancels.",
+    "label": "Octave −"
+   },
+   "btn.octplus": {
+    "fn": "Shift the keys up by full octaves. On action pages and in dialogs, does it/confirms.",
+    "label": "Octave +"
+   },
+   "btn.play": {
+    "fn": "Transport. PLAY counts in first when a track is armed and COUNT-IN is set (not with an external clock); PLAY stops from the menu and from a dialog; its LED turns green while playing.",
+    "label": "Play"
+   },
+   "btn.rec": {
+    "fn": "Record — works on every page. Tap arms a track; live loop recording with overdub is documented. On SEQ > STEP while stopped, starts step recording.",
+    "label": "Record"
+   },
+   "btn.save": {
+    "fn": "Tap cycles the SAVE pages (USER, PRESETS, PHRASES, PROJECT, TOOLS). Hold: one-step undo of edits, pattern tools, INIT/CLEAN INIT and hand-edited steps.",
+    "label": "Save / Undo"
+   },
+   "enc.algorithm": {
+    "fn": "Select the track, on every page (4 tracks, 8 voices shared).",
+    "label": "Track"
+   },
+   "enc.presets": {
+    "fn": "Change the selected track's sound, from every page that is not a list. Loading a sound never touches your patterns.",
+    "label": "Sound"
+   },
+   "enc.select": {
+    "fn": "Default (MENU > CONTROL > SELECT = BPM): the tempo. Alternatives in the menu: PAGE (steps the pages of the family shown), MODW (mod wheel, MIDI CC1), VEL (the velocity the keys play at).",
+    "label": "Tempo / Select"
+   },
+   "key.b1": {
+    "fn": "Play the selected track (subject to the SCL page's quantize/chord settings).",
+    "label": "Play note"
+   },
+   "key.b10": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.b11": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.b2": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.b3": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.b4": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.b5": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.b6": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.b7": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.b8": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.b9": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w1": {
+    "fn": "Play the selected track (subject to the SCL page's quantize/chord settings).",
+    "label": "Play note"
+   },
+   "key.w10": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w11": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w12": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w13": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w14": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w15": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w16": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w2": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w3": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w4": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w5": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w6": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w7": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w8": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "key.w9": {
+    "fn": "Play the selected track.",
+    "label": "Play note"
+   },
+   "knob.master": {
+    "fn": "Master volume. Also sets the USB audio level when MENU > USB LEVEL = MASTER.",
+    "label": "Master"
+   }
+  },
+  "home": {
+   "knob.k1": {
+    "fn": "Level of track 1 — only in the LEVELS variant of HOME (MENU > DISPLAY > HOME = LEVELS). In the default SCOPE/TRACKS variants the knob assignments are not documented.",
+    "label": "T1 Level"
+   },
+   "knob.k2": {
+    "fn": "Level of track 2 (LEVELS variant only).",
+    "label": "T2 Level"
+   },
+   "knob.k3": {
+    "fn": "Level of track 3 (LEVELS variant only).",
+    "label": "T3 Level"
+   },
+   "knob.k4": {
+    "fn": "Level of track 4 (LEVELS variant only).",
+    "label": "T4 Level"
+   }
+  },
+  "menu": {
+   "btn.home": {
+    "fn": "Close the menu.",
+    "label": "Close menu"
+   },
+   "btn.octminus": {
+    "fn": "Change the value of the row under the cursor (down).",
+    "label": "Value −"
+   },
+   "btn.octplus": {
+    "fn": "Change the value of the row under the cursor (up); also opens the CALIBRATION, INFO and ABOUT rows.",
+    "label": "Value +"
+   },
+   "enc.algorithm": {
+    "fn": "Move between the menu tabs: DISPLAY, CONTROL, AUDIO, MIDI, SYSTEM.",
+    "label": "Tab"
+   },
+   "enc.presets": {
+    "fn": "Move through the rows of the current tab.",
+    "label": "Row"
+   }
+  },
+  "save": {
+   "btn.octplus": {
+    "fn": "Confirm, twice (quick save: pick a slot with KNOB 1, then OCT+ and OCT+ again; name it with the keys).",
+    "label": "Confirm"
+   },
+   "knob.k1": {
+    "fn": "Pick the save slot (quick save).",
+    "label": "Slot"
+   }
+  },
+  "save-presets": {
+   "knob.k3": {
+    "fn": "Favourite (documented in the 1.5.1 release notes).",
+    "label": "Fav"
+   },
+   "knob.k4": {
+    "fn": "List (documented in the 1.5.1 release notes).",
+    "label": "List"
+   }
+  },
+  "save-project": {
+   "knob.k2": {
+    "fn": "Pick ERASE: OCT+ asks 'ERASE PROJECT B?', OCT+ again erases the slot. Only while stopped.",
+    "label": "Erase"
+   }
+  },
+  "save-tools": {
+   "knob.k2": {
+    "fn": "INIT loads the engine's first preset; one click past INIT is CLEAN INIT (the engine's basic sound; it asks first; one undo).",
+    "label": "Init"
+   }
+  },
+  "seq-tools": {
+   "btn.octminus": {
+    "fn": "Put the track back as the layer found it.",
+    "label": "Restore"
+   },
+   "key.w13": {
+    "fn": "DOUBLE: pattern doubled (steps repeated after themselves, length ×2, max 64).",
+    "label": "Double",
+    "notes": "Pitch D5."
+   },
+   "key.w14": {
+    "fn": "HALF: keep the first half of the pattern.",
+    "label": "Half",
+    "notes": "Pitch E5."
+   },
+   "key.w8": {
+    "fn": "EUCLID: write a Euclidean rhythm at once; then KNOB 1 = HITS, KNOB 2 = STEPS, KNOB 3 = ROT, OCT+ keeps it, OCT− cancels. On DRUM it writes the selected lane.",
+    "label": "Euclid",
+    "notes": "Pitch F4. Other SEQ TOOLS keys (CLEAR, REVERSE, SHIFT, RANDOM, COOK, BEAT) are documented as a group but their individual keys are not named in the wiki text."
+   },
+   "knob.k1": {
+    "fn": "Pattern length (in the SEQ TOOLS layer; the layer's knobs are LEN, DIV, SWING, GATE).",
+    "label": "Len"
+   },
+   "knob.k2": {
+    "fn": "Pattern division.",
+    "label": "Div"
+   },
+   "knob.k3": {
+    "fn": "Pattern swing.",
+    "label": "Swing"
+   },
+   "knob.k4": {
+    "fn": "Note gate.",
+    "label": "Gate"
+   }
+  },
+  "step": {
+   "btn.edit": {
+    "fn": "With a step held: clear that step's locks.",
+    "label": "Clear locks"
+   },
+   "btn.rec": {
+    "fn": "Step recording: REC on STEP while stopped starts it at the cursor; during playback, hold SEQ and tap REC for STEP REC, again for LIVE REC.",
+    "label": "Step record"
+   },
+   "enc.presets": {
+    "fn": "With a step held: its NUDGE.",
+    "label": "Nudge"
+   },
+   "key.b1": {
+    "fn": "Select a drum lane (drum grid, on a DRUM track).",
+    "label": "Drum lane"
+   },
+   "key.b10": {
+    "fn": "Select a drum lane (drum grid).",
+    "label": "Drum lane"
+   },
+   "key.b11": {
+    "fn": "Select a drum lane (drum grid).",
+    "label": "Drum lane"
+   },
+   "key.b2": {
+    "fn": "Select a drum lane (drum grid).",
+    "label": "Drum lane"
+   },
+   "key.b3": {
+    "fn": "Select a drum lane (drum grid).",
+    "label": "Drum lane"
+   },
+   "key.b4": {
+    "fn": "Select a drum lane (drum grid).",
+    "label": "Drum lane"
+   },
+   "key.b5": {
+    "fn": "Select a drum lane (drum grid).",
+    "label": "Drum lane"
+   },
+   "key.b6": {
+    "fn": "Select a drum lane (drum grid).",
+    "label": "Drum lane"
+   },
+   "key.b7": {
+    "fn": "Select a drum lane (drum grid).",
+    "label": "Drum lane"
+   },
+   "key.b8": {
+    "fn": "Select a drum lane (drum grid).",
+    "label": "Drum lane"
+   },
+   "key.b9": {
+    "fn": "Select a drum lane (drum grid).",
+    "label": "Drum lane"
+   },
+   "key.w1": {
+    "fn": "A step of the drum grid (on a DRUM track); on the piano roll, enter notes / step-record at the cursor.",
+    "label": "Step / note"
+   },
+   "key.w10": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w11": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w12": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w13": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w14": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w15": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w16": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w2": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w3": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w4": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w5": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w6": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w7": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w8": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "key.w9": {
+    "fn": "Drum-grid step / piano-roll note entry.",
+    "label": "Step / note"
+   },
+   "knob.k1": {
+    "fn": "With a step held: parameter-lock this knob's parameter on that step.",
+    "label": "Param lock 1"
+   },
+   "knob.k2": {
+    "fn": "With a step held: parameter-lock this knob's parameter on that step.",
+    "label": "Param lock 2"
+   },
+   "knob.k3": {
+    "fn": "On a note step: set that note's length — right ties the steps after it on, left takes them back; stops before the next note (NOTE AHEAD). With a step held, also a parameter lock.",
+    "label": "Len"
+   },
+   "knob.k4": {
+    "fn": "With a step held: parameter-lock this knob's parameter on that step.",
+    "label": "Param lock 4"
+   }
+  },
+  "edit2-fm6": {
+   "knob.k4": {
+    "label": "Slot",
+    "fn": "FM6 slot (documented in the Engines wiki page)."
+   }
+  },
+  "edit2-phase": {
+   "knob.k4": {
+    "label": "Fold",
+    "fn": "FOLD — the fourth value on EDIT 2 for PHASE tracks (documented in the Engines wiki page)."
+   }
+  }
+ },
+ "description": "The custom firmware the others build on, by Leo Kuroshita (Hügelton Instruments): the FM-1's own synth engines, a 4-track sequencer, effects and a browser editor. Drafted from the official GitHub wiki — only documented controls are mapped; the wiki does not state per-knob assignments for many sound pages (EDIT 1/2, LFO, ENV, SCL, ARP), so those pages carry no knob entries here. The wiki calls btn.sel 'SCL' and btn.globle 'GLO'.",
+ "firmware": "1.8.4",
+ "format": "fm1-control-map",
+ "name": "Felucca",
+ "pages": [
+  {
+   "description": "Always on — these work the same on every page.",
+   "id": "global",
+   "name": "Global",
+   "via": ""
+  },
+  {
+   "description": "Home. In the LEVELS variant (MENU > DISPLAY > HOME = LEVELS) KNOB 1–4 set the track levels; the default SCOPE/TRACKS variants' knob assignments are not documented.",
+   "id": "home",
+   "name": "HOME",
+   "via": "btn.home"
+  },
+  {
+   "description": "BPM, swing, clock source. Per-knob order is not documented except KNOB 1 = BPM.",
+   "id": "clock",
+   "name": "CLOCK",
+   "via": "btn.home"
+  },
+  {
+   "description": "Settings menu: DISPLAY, CONTROL, AUDIO, MIDI, SYSTEM tabs.",
+   "id": "menu",
+   "name": "Menu",
+   "via": "btn.home"
+  },
+  {
+   "description": "Piano roll, or the drum grid on a DRUM track (white keys = steps, black keys = lanes).",
+   "id": "step",
+   "name": "SEQ · STEP",
+   "via": "btn.seq"
+  },
+  {
+   "description": "The cursor step's values on the knobs: CHANCE, RATCH, NUDGE, VEL.",
+   "id": "detail",
+   "name": "SEQ · DETAIL",
+   "via": "btn.seq"
+  },
+  {
+   "description": "A list of everything on the track's steps: chances, ratchets, nudges, velocities, locks and automation events.",
+   "id": "automation",
+   "name": "SEQ · AUTOMATION",
+   "via": "btn.seq"
+  },
+  {
+   "description": "Quick layer on every page (hold SEQ): pattern tools on the keys, LEN/DIV/SWING/GATE on the knobs.",
+   "id": "seq-tools",
+   "name": "SEQ TOOLS layer",
+   "via": "btn.seq"
+  },
+  {
+   "description": "Quick save: pick a slot with KNOB 1, OCT+ twice, name it with the keys.",
+   "id": "save",
+   "name": "SAVE (quick save)",
+   "via": "btn.save"
+  },
+  {
+   "description": "Sound presets page. KNOB 3 = FAV and KNOB 4 = LIST are documented in the 1.5.1 notes; other knob assignments are not documented.",
+   "id": "save-presets",
+   "name": "SAVE · PRESETS",
+   "via": "btn.save"
+  },
+  {
+   "description": "Project slots A–D. KNOB 2 = ERASE is documented; other assignments are not.",
+   "id": "save-project",
+   "name": "SAVE · PROJECT",
+   "via": "btn.save"
+  },
+  {
+   "description": "Tools page. KNOB 2 = INIT / CLEAN INIT is documented; other assignments are not.",
+   "id": "save-tools",
+   "name": "SAVE · TOOLS",
+   "via": "btn.save"
+  },
+  {
+   "description": "The ANALOG track's filter page (after EDIT 2). The other EDIT pages' (EDIT 1, EDIT 2, VOICE, FM6 OPERATOR…) per-knob assignments are not stated in the wiki text, except the two EDIT 2 exceptions below.",
+   "id": "edit-filter",
+   "name": "EDIT · FILTER (ANALOG)",
+   "via": "btn.edit"
+  },
+  {
+   "id": "edit2-fm6",
+   "name": "EDIT 2 · FM6",
+   "description": "FM6 tracks: KNOB 4 on EDIT 2 is SLOT. The rest of the FM6 EDIT 2 knob assignments are not stated in the wiki text.",
+   "via": "btn.edit"
+  },
+  {
+   "id": "edit2-phase",
+   "name": "EDIT 2 · PHASE",
+   "description": "PHASE tracks: the fourth value on EDIT 2 is FOLD. Its exact knob binding is not stated beyond 'the fourth value'.",
+   "via": "btn.edit"
+  },
+  {
+   "description": "Hold EDIT: the selected track's engine quick actions on the keys. For DRUM tracks, black keys 1–8 mute lanes and F5 is CLEAN INIT; other engines' key maps are not named in the wiki text.",
+   "id": "edit-layer",
+   "name": "EDIT layer",
+   "via": "btn.edit"
+  },
+  {
+   "description": "ENV DEST page. KNOB 4 = ESYNC is documented; the ENV and ENV DEST pages' other knob assignments are not stated in the wiki text.",
+   "id": "env-dest",
+   "name": "ENV DEST",
+   "via": "btn.env"
+  },
+  {
+   "description": "Hold FX: performance effects on the keys. Only REV THROW (D5) and ECHO THROW (E5) are named by key in the wiki text; other effects are assignable to any white key via PRESETS.",
+   "id": "fx-layer",
+   "name": "FX layer",
+   "via": "btn.fx"
+  },
+  {
+   "description": "Hold GLO: mutes, solos, levels, TAP tempo, MIDI LEARN (D4) and FILL (E4) on the keys/knobs. The individual mute/solo/TAP keys are not named in the wiki text.",
+   "id": "glo-layer",
+   "name": "GLO layer",
+   "via": "btn.globle"
+  }
+ ],
+ "version": 1
+}

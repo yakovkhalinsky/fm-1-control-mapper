@@ -1,0 +1,1756 @@
+{
+ "format": "fm1-control-map",
+ "version": 1,
+ "name": "Skiff",
+ "firmware": "2.7.2",
+ "description": "Six-track groovebox firmware by illuminus5, built on Felucca: synths, drums, samples, a step sequencer with parameter locks, song mode and performance layers. Drafted from the official \"Learn Skiff\" manual — only documented controls are mapped. Where the manual lists knob cards without numbering them, knob positions follow the documented card order (noted per entry).",
+ "pages": [
+  {
+   "id": "global",
+   "name": "Global",
+   "description": "Always on — these work the same on every page. HOME doubles as SHIFT: hold it for layers and shifted actions; release it alone for the menu.",
+   "via": ""
+  },
+  {
+   "id": "home",
+   "name": "HOME",
+   "description": "The selected track and its sound. ALGORITHM picks the track, PRESETS the sound, KNOB 1–4 are the sound's four main controls (engine-dependent; ANALOG example: CUTOFF, RES, ATTACK, RELEASE).",
+   "via": "btn.home"
+  },
+  {
+   "id": "env",
+   "name": "ENV",
+   "description": "The amplitude envelope.",
+   "via": "btn.env"
+  },
+  {
+   "id": "env2",
+   "name": "ENV 2",
+   "description": "The filter envelope (same layout as ENV).",
+   "via": "btn.env"
+  },
+  {
+   "id": "lfo",
+   "name": "LFO",
+   "description": "The LFO.",
+   "via": "btn.lfo"
+  },
+  {
+   "id": "lfo2",
+   "name": "LFO 2",
+   "description": "LFO sync and trigger behaviour.",
+   "via": "btn.lfo"
+  },
+  {
+   "id": "mod",
+   "name": "MOD",
+   "description": "The modulation matrix (third LFO page).",
+   "via": "btn.lfo"
+  },
+  {
+   "id": "edit1-analog",
+   "name": "EDIT 1 · ANALOG",
+   "description": "ANALOG engine, first EDIT page (oscillator). Other engines have their own EDIT 1/2 pages; only the ANALOG, FM6 and DRUM lists were retrieved in full.",
+   "via": "btn.edit"
+  },
+  {
+   "id": "edit2-analog",
+   "name": "EDIT 2 · ANALOG",
+   "description": "ANALOG engine, second EDIT page (filter).",
+   "via": "btn.edit"
+  },
+  {
+   "id": "voice",
+   "name": "VOICE",
+   "description": "Voice behaviour.",
+   "via": "btn.edit"
+  },
+  {
+   "id": "voice2",
+   "name": "VOICE 2",
+   "description": "Voice allocation. The fourth card on this page is not named in the retrieved manual text.",
+   "via": "btn.edit"
+  },
+  {
+   "id": "samples",
+   "name": "SAMPLES",
+   "description": "Sample engine page.",
+   "via": "btn.edit"
+  },
+  {
+   "id": "lanes",
+   "name": "LANES",
+   "description": "Drum lane editing.",
+   "via": "btn.edit"
+  },
+  {
+   "id": "lane-mix",
+   "name": "LANE MIX",
+   "description": "Drum lane mix. The fourth knob is not documented in the retrieved manual text.",
+   "via": "btn.edit"
+  },
+  {
+   "id": "drum-edit1",
+   "name": "DRUM EDIT 1",
+   "description": "DRUM engine, first EDIT page.",
+   "via": "btn.edit"
+  },
+  {
+   "id": "scale",
+   "name": "SCALE",
+   "description": "Scale and quantize (the manual's SCL family; the button is labelled SEL on the panel).",
+   "via": "btn.sel"
+  },
+  {
+   "id": "chord",
+   "name": "CHORD",
+   "description": "Chord playing.",
+   "via": "btn.sel"
+  },
+  {
+   "id": "follow",
+   "name": "FOLLOW",
+   "description": "Follow mode. The fourth knob is not documented in the retrieved manual text.",
+   "via": "btn.sel"
+  },
+  {
+   "id": "arp",
+   "name": "ARP",
+   "description": "The arpeggiator.",
+   "via": "btn.arp"
+  },
+  {
+   "id": "arp2",
+   "name": "ARP 2",
+   "description": "Arpeggiator extras.",
+   "via": "btn.arp"
+  },
+  {
+   "id": "notes",
+   "name": "SEQ · NOTES",
+   "description": "Melodic step editing: PRESETS walks the steps; hold a step and turn KNOB 1–4 for parameter locks.",
+   "via": "btn.seq"
+  },
+  {
+   "id": "notes-drums",
+   "name": "SEQ · NOTES (drums)",
+   "description": "The drum grid: white keys are the 16 steps, black keys pick the lane. Only three lane keys are named in the retrieved manual text (BD, SD, CH).",
+   "via": "btn.seq"
+  },
+  {
+   "id": "feel",
+   "name": "SEQ · FEEL",
+   "description": "Per-step feel.",
+   "via": "btn.seq"
+  },
+  {
+   "id": "pattern",
+   "name": "SEQ · PATTERN",
+   "description": "Pattern settings.",
+   "via": "btn.seq"
+  },
+  {
+   "id": "automation",
+   "name": "SEQ · AUTOMATION",
+   "description": "Automation lanes.",
+   "via": "btn.seq"
+  },
+  {
+   "id": "song",
+   "name": "SEQ · SONG",
+   "description": "Song mode.",
+   "via": "btn.seq"
+  },
+  {
+   "id": "save-presets",
+   "name": "SAVE · PRESETS",
+   "description": "Preset sounds.",
+   "via": "btn.save"
+  },
+  {
+   "id": "save-user",
+   "name": "SAVE · USER",
+   "description": "User slots.",
+   "via": "btn.save"
+  },
+  {
+   "id": "save-patterns",
+   "name": "SAVE · PATTERNS",
+   "description": "Pattern slots. Only KNOB 4 (ACTION) is documented in the retrieved manual text.",
+   "via": "btn.save"
+  },
+  {
+   "id": "save-project",
+   "name": "SAVE · PROJECT",
+   "description": "Project slots.",
+   "via": "btn.save"
+  },
+  {
+   "id": "name",
+   "name": "NAME",
+   "description": "Naming a save: the white keys type phone-style (two letters per key, upper octave mirrors), black keys edit.",
+   "via": "btn.save"
+  },
+  {
+   "id": "fx-delay",
+   "name": "FX · DELAY",
+   "description": "Delay page: the track's send beside TIME, FEEDBACK and COLOR.",
+   "via": "btn.fx"
+  },
+  {
+   "id": "fx-reverb",
+   "name": "FX · REVERB",
+   "description": "Reverb page: the track's send beside TYPE, SIZE and DAMP.",
+   "via": "btn.fx"
+  },
+  {
+   "id": "menu",
+   "name": "MENU",
+   "description": "Hold HOME and release it alone to open the menu: tabs DISPLAY, CONTROL, AUDIO, SYSTEM, MIDI.",
+   "via": "btn.home"
+  },
+  {
+   "id": "fx-layer",
+   "name": "FX layer",
+   "description": "Hold FX: performance effects on the keys, track mutes on the black keys, throws on the knobs.",
+   "via": "btn.fx"
+  },
+  {
+   "id": "glo-layer",
+   "name": "GLO layer",
+   "description": "Hold GLO: solos and mutes on the keys, track levels on the knobs.",
+   "via": "btn.globle"
+  },
+  {
+   "id": "perform",
+   "name": "PERFORM layer",
+   "description": "Hold ARP: launch song entries A–P from the white keys, stage mutes on the black keys, throws on the knobs.",
+   "via": "btn.arp"
+  },
+  {
+   "id": "seq-tools",
+   "name": "SEQ TOOLS layer",
+   "description": "Hold SEQ: pattern tools on the keys. On drums, W7 is BEAT and W9–W12 are lane tools.",
+   "via": "btn.seq"
+  },
+  {
+   "id": "edit-layer",
+   "name": "EDIT layer",
+   "description": "Hold EDIT: pick the sound's engine from the white keys. On DRUM tracks, black keys 1–8 mute lanes and OCT+ turns all lanes on.",
+   "via": "btn.edit"
+  },
+  {
+   "id": "sel-layer",
+   "name": "SEL layer",
+   "description": "Hold SEL (the manual's SCL): any key sets the scale root.",
+   "via": "btn.sel"
+  },
+  {
+   "id": "rec-layer",
+   "name": "REC layer",
+   "description": "SHIFT + REC (locked): recording setup.",
+   "via": "btn.rec"
+  },
+  {
+   "id": "free-take",
+   "name": "FREE TAKE",
+   "description": "SHIFT + SAVE, then FREE TAKE: record freely and let Skiff guess the loop.",
+   "via": "btn.save"
+  }
+ ],
+ "assignments": {
+  "global": {
+   "knob.master": {
+    "label": "Volume",
+    "fn": "Master volume."
+   },
+   "btn.play": {
+    "label": "Play / stop",
+    "fn": "Transport. In GLO the PLAY button starts playback from the first entry."
+   },
+   "btn.rec": {
+    "label": "Record arm",
+    "fn": "Tap arms the selected track for recording."
+   },
+   "btn.save": {
+    "label": "Save / Undo",
+    "fn": "Tap opens the SAVE pages. Hold: undo (six levels — restores sounds, steps, patterns, projects, MIXER and GLO). SHIFT+ SAVE: TAKE / FREE TAKE."
+   },
+   "btn.octminus": {
+    "label": "Octave −",
+    "fn": "Shift the keys one octave down (±3). OCT− and OCT+ together reset to the middle octave; holding both for 5 s enters chip boot/update mode."
+   },
+   "btn.octplus": {
+    "label": "Octave +",
+    "fn": "Shift the keys one octave up (±3)."
+   },
+   "enc.algorithm": {
+    "label": "Track",
+    "fn": "Select the track (T1–T6), on every page."
+   },
+   "enc.select": {
+    "label": "Pages / tempo",
+    "fn": "Steps through the pages of a family. With BPM LOCK on (the default) SELECT is the tempo only in GLO; with BPM LOCK off it is the tempo everywhere."
+   },
+   "enc.presets": {
+    "label": "Sound",
+    "fn": "Change the selected track's sound, from most pages."
+   },
+   "key.w1": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w2": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w3": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w4": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w5": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w6": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w7": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w8": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w9": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w10": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w11": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w12": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w13": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w14": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w15": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.w16": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.b1": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.b2": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.b3": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.b4": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.b5": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.b6": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.b7": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.b8": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.b9": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.b10": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   },
+   "key.b11": {
+    "label": "Play track",
+    "fn": "Play the selected track. On DRUM tracks the keys play the kit in a GM-style layout (documented examples: F4 = kick, G4 = snare, F♯4 = closed hat)."
+   }
+  },
+  "home": {
+   "enc.algorithm": {
+    "label": "Track",
+    "fn": "Select track T1–T6."
+   },
+   "enc.presets": {
+    "label": "Sound",
+    "fn": "Change the selected track's sound."
+   },
+   "knob.k1": {
+    "label": "Main control 1",
+    "fn": "The sound's first main control (ANALOG example: CUTOFF)."
+   },
+   "knob.k2": {
+    "label": "Main control 2",
+    "fn": "The sound's second main control (ANALOG example: RES)."
+   },
+   "knob.k3": {
+    "label": "Main control 3",
+    "fn": "The sound's third main control (ANALOG example: ATTACK)."
+   },
+   "knob.k4": {
+    "label": "Main control 4",
+    "fn": "The sound's fourth main control (ANALOG example: RELEASE)."
+   }
+  },
+  "env": {
+   "knob.k1": {
+    "label": "Attack",
+    "fn": "Envelope attack."
+   },
+   "knob.k2": {
+    "label": "Decay",
+    "fn": "Envelope decay."
+   },
+   "knob.k3": {
+    "label": "Sustain",
+    "fn": "Envelope sustain."
+   },
+   "knob.k4": {
+    "label": "Release",
+    "fn": "Envelope release."
+   }
+  },
+  "env2": {
+   "knob.k1": {
+    "label": "Attack",
+    "fn": "Filter envelope attack."
+   },
+   "knob.k2": {
+    "label": "Decay",
+    "fn": "Filter envelope decay."
+   },
+   "knob.k3": {
+    "label": "Sustain",
+    "fn": "Filter envelope sustain."
+   },
+   "knob.k4": {
+    "label": "Release",
+    "fn": "Filter envelope release."
+   }
+  },
+  "lfo": {
+   "knob.k1": {
+    "label": "Rate",
+    "fn": "LFO rate."
+   },
+   "knob.k2": {
+    "label": "Wave",
+    "fn": "LFO waveform."
+   },
+   "knob.k3": {
+    "label": "Phase",
+    "fn": "LFO phase."
+   },
+   "knob.k4": {
+    "label": "Fade",
+    "fn": "LFO fade."
+   }
+  },
+  "lfo2": {
+   "knob.k1": {
+    "label": "Sync",
+    "fn": "LFO sync."
+   },
+   "knob.k2": {
+    "label": "Trig",
+    "fn": "LFO trigger.",
+    "notes": "Knob position follows the manual's card order; TRIG is not individually numbered in the retrieved manual text."
+   },
+   "knob.k3": {
+    "label": "Polarity",
+    "fn": "LFO polarity."
+   },
+   "knob.k4": {
+    "label": "Env Sync",
+    "fn": "LFO envelope sync."
+   }
+  },
+  "mod": {
+   "knob.k1": {
+    "label": "Route",
+    "fn": "Modulation route, 1–11."
+   },
+   "knob.k2": {
+    "label": "Source",
+    "fn": "Modulation source (slots 8–11)."
+   },
+   "knob.k3": {
+    "label": "Dest",
+    "fn": "Modulation destination (slots 8–11)."
+   },
+   "knob.k4": {
+    "label": "Amount",
+    "fn": "Modulation amount."
+   }
+  },
+  "edit1-analog": {
+   "knob.k1": {
+    "label": "Wave",
+    "fn": "Oscillator waveform."
+   },
+   "knob.k2": {
+    "label": "Detune",
+    "fn": "Oscillator detune."
+   },
+   "knob.k3": {
+    "label": "Mix",
+    "fn": "Oscillator mix."
+   },
+   "knob.k4": {
+    "label": "Noise",
+    "fn": "Noise amount."
+   }
+  },
+  "edit2-analog": {
+   "knob.k1": {
+    "label": "Cutoff",
+    "fn": "Filter cutoff."
+   },
+   "knob.k2": {
+    "label": "Res",
+    "fn": "Filter resonance."
+   },
+   "knob.k3": {
+    "label": "Drive",
+    "fn": "Filter drive."
+   },
+   "knob.k4": {
+    "label": "Keytrk",
+    "fn": "Filter keyboard tracking."
+   }
+  },
+  "voice": {
+   "knob.k1": {
+    "label": "Voice",
+    "fn": "Voice mode.",
+    "notes": "Knob position follows the manual's card order."
+   },
+   "knob.k2": {
+    "label": "Glide",
+    "fn": "Glide amount."
+   },
+   "knob.k3": {
+    "label": "Gl Mode",
+    "fn": "Glide mode.",
+    "notes": "Knob position follows the manual's card order."
+   },
+   "knob.k4": {
+    "label": "Priority",
+    "fn": "Note priority.",
+    "notes": "Knob position follows the manual's card order."
+   }
+  },
+  "voice2": {
+   "knob.k1": {
+    "label": "Alloc",
+    "fn": "Voice allocation.",
+    "notes": "Knob position follows the manual's card order."
+   },
+   "knob.k2": {
+    "label": "Detune",
+    "fn": "Voice detune.",
+    "notes": "Knob position follows the manual's card order."
+   },
+   "knob.k3": {
+    "label": "Spread",
+    "fn": "Voice spread."
+   }
+  },
+  "samples": {
+   "knob.k1": {
+    "label": "Sample",
+    "fn": "Sample number."
+   },
+   "knob.k2": {
+    "label": "Level",
+    "fn": "Sample level."
+   },
+   "knob.k3": {
+    "label": "Reverb",
+    "fn": "Reverb send."
+   },
+   "knob.k4": {
+    "label": "Delay",
+    "fn": "Delay send."
+   }
+  },
+  "lanes": {
+   "knob.k1": {
+    "label": "Lane",
+    "fn": "Select the drum lane."
+   },
+   "knob.k2": {
+    "label": "Level",
+    "fn": "Lane level."
+   },
+   "knob.k3": {
+    "label": "Tune",
+    "fn": "Lane tuning."
+   },
+   "knob.k4": {
+    "label": "Decay",
+    "fn": "Lane decay."
+   }
+  },
+  "lane-mix": {
+   "knob.k1": {
+    "label": "Lane",
+    "fn": "Select the drum lane."
+   },
+   "knob.k2": {
+    "label": "Level",
+    "fn": "Lane level."
+   },
+   "knob.k3": {
+    "label": "Pan",
+    "fn": "Lane pan."
+   }
+  },
+  "drum-edit1": {
+   "knob.k1": {
+    "label": "Kit",
+    "fn": "Drum kit."
+   },
+   "knob.k2": {
+    "label": "Pitch",
+    "fn": "Kit pitch."
+   },
+   "knob.k3": {
+    "label": "Tone",
+    "fn": "Kit tone."
+   },
+   "knob.k4": {
+    "label": "Decay",
+    "fn": "Kit decay."
+   }
+  },
+  "scale": {
+   "knob.k1": {
+    "label": "Root",
+    "fn": "Scale root.",
+    "notes": "Knob position follows the manual's card order."
+   },
+   "knob.k2": {
+    "label": "Scale",
+    "fn": "Scale."
+   },
+   "knob.k3": {
+    "label": "Quantize",
+    "fn": "Quantize mode: WHITE / SNAP / SEQ / SEQ+T / SOLO."
+   },
+   "knob.k4": {
+    "label": "Transp",
+    "fn": "Transpose."
+   }
+  },
+  "chord": {
+   "knob.k1": {
+    "label": "Chord Keys",
+    "fn": "Chord keys mode."
+   },
+   "knob.k2": {
+    "label": "Voicing",
+    "fn": "Chord voicing."
+   },
+   "knob.k3": {
+    "label": "Strum",
+    "fn": "Chord strum."
+   },
+   "knob.k4": {
+    "label": "Dir",
+    "fn": "Chord direction."
+   }
+  },
+  "follow": {
+   "knob.k1": {
+    "label": "Follow",
+    "fn": "Follow on/off."
+   },
+   "knob.k2": {
+    "label": "Mode",
+    "fn": "Follow mode."
+   },
+   "knob.k3": {
+    "label": "Note",
+    "fn": "Follow note."
+   }
+  },
+  "arp": {
+   "knob.k1": {
+    "label": "Mode",
+    "fn": "Arpeggiator mode."
+   },
+   "knob.k2": {
+    "label": "Rate",
+    "fn": "Arpeggiator rate."
+   },
+   "knob.k3": {
+    "label": "Octave",
+    "fn": "Arpeggiator octaves."
+   },
+   "knob.k4": {
+    "label": "Gate",
+    "fn": "Arpeggiator gate."
+   }
+  },
+  "arp2": {
+   "knob.k1": {
+    "label": "Swing",
+    "fn": "Arpeggiator swing."
+   },
+   "knob.k2": {
+    "label": "Chance",
+    "fn": "Arpeggiator chance."
+   },
+   "knob.k3": {
+    "label": "Hold",
+    "fn": "Arpeggiator hold."
+   },
+   "knob.k4": {
+    "label": "Order",
+    "fn": "Arpeggiator order."
+   }
+  },
+  "notes": {
+   "enc.presets": {
+    "label": "Step cursor",
+    "fn": "Walk the steps."
+   },
+   "knob.k1": {
+    "label": "Pitch",
+    "fn": "The cursor step's pitch."
+   },
+   "knob.k2": {
+    "label": "Start",
+    "fn": "The cursor step's start."
+   },
+   "knob.k3": {
+    "label": "Length",
+    "fn": "The cursor step's length."
+   },
+   "knob.k4": {
+    "label": "Velocity",
+    "fn": "The cursor step's velocity."
+   },
+   "btn.edit": {
+    "label": "Delete step",
+    "fn": "SHIFT + EDIT deletes the cursor step."
+   },
+   "btn.octminus": {
+    "label": "Copy step",
+    "fn": "SHIFT + OCT− copies the cursor step."
+   },
+   "btn.octplus": {
+    "label": "Paste step",
+    "fn": "SHIFT + OCT+ pastes the copied step."
+   }
+  },
+  "notes-drums": {
+   "knob.k1": {
+    "label": "Lane",
+    "fn": "Select the drum lane."
+   },
+   "knob.k2": {
+    "label": "Hit",
+    "fn": "Hit type."
+   },
+   "knob.k3": {
+    "label": "Acc",
+    "fn": "Accent."
+   },
+   "knob.k4": {
+    "label": "Velocity",
+    "fn": "Step velocity."
+   },
+   "key.w1": {
+    "label": "Step",
+    "fn": "Step 1 of the drum grid."
+   },
+   "key.w2": {
+    "label": "Step",
+    "fn": "Step 2 of the drum grid."
+   },
+   "key.w3": {
+    "label": "Step",
+    "fn": "Step 3 of the drum grid."
+   },
+   "key.w4": {
+    "label": "Step",
+    "fn": "Step 4 of the drum grid."
+   },
+   "key.w5": {
+    "label": "Step",
+    "fn": "Step 5 of the drum grid."
+   },
+   "key.w6": {
+    "label": "Step",
+    "fn": "Step 6 of the drum grid."
+   },
+   "key.w7": {
+    "label": "Step",
+    "fn": "Step 7 of the drum grid."
+   },
+   "key.w8": {
+    "label": "Step",
+    "fn": "Step 8 of the drum grid."
+   },
+   "key.w9": {
+    "label": "Step",
+    "fn": "Step 9 of the drum grid."
+   },
+   "key.w10": {
+    "label": "Step",
+    "fn": "Step 10 of the drum grid."
+   },
+   "key.w11": {
+    "label": "Step",
+    "fn": "Step 11 of the drum grid."
+   },
+   "key.w12": {
+    "label": "Step",
+    "fn": "Step 12 of the drum grid."
+   },
+   "key.w13": {
+    "label": "Step",
+    "fn": "Step 13 of the drum grid."
+   },
+   "key.w14": {
+    "label": "Step",
+    "fn": "Step 14 of the drum grid."
+   },
+   "key.w15": {
+    "label": "Step",
+    "fn": "Step 15 of the drum grid."
+   },
+   "key.w16": {
+    "label": "Step",
+    "fn": "Step 16 of the drum grid."
+   },
+   "key.b1": {
+    "label": "BD lane",
+    "fn": "Pick the bass drum lane."
+   },
+   "key.b2": {
+    "label": "SD lane",
+    "fn": "Pick the snare lane."
+   },
+   "key.b4": {
+    "label": "CH lane",
+    "fn": "Pick the closed hat lane."
+   }
+  },
+  "feel": {
+   "knob.k1": {
+    "label": "Chance",
+    "fn": "Step chance."
+   },
+   "knob.k2": {
+    "label": "Ratchet",
+    "fn": "Step ratchet."
+   },
+   "knob.k3": {
+    "label": "Nudge",
+    "fn": "Step nudge."
+   },
+   "knob.k4": {
+    "label": "Type",
+    "fn": "Feel type."
+   }
+  },
+  "pattern": {
+   "knob.k1": {
+    "label": "Length",
+    "fn": "Pattern length."
+   },
+   "knob.k2": {
+    "label": "Div",
+    "fn": "Pattern division."
+   },
+   "knob.k3": {
+    "label": "Swing",
+    "fn": "Pattern swing."
+   },
+   "knob.k4": {
+    "label": "Gate",
+    "fn": "Pattern gate."
+   },
+   "enc.presets": {
+    "label": "Dir",
+    "fn": "Pattern direction."
+   }
+  },
+  "automation": {
+   "knob.k1": {
+    "label": "Row",
+    "fn": "Automation row."
+   },
+   "knob.k2": {
+    "label": "Move step",
+    "fn": "Move the step."
+   },
+   "knob.k3": {
+    "label": "Parameter",
+    "fn": "Automation parameter."
+   },
+   "knob.k4": {
+    "label": "Value",
+    "fn": "Automation value."
+   }
+  },
+  "song": {
+   "knob.k1": {
+    "label": "Entry",
+    "fn": "Song entry."
+   },
+   "knob.k2": {
+    "label": "Content",
+    "fn": "Entry content."
+   },
+   "knob.k3": {
+    "label": "Reps",
+    "fn": "Entry repeats."
+   },
+   "knob.k4": {
+    "label": "Song",
+    "fn": "Song."
+   }
+  },
+  "save-presets": {
+   "knob.k1": {
+    "label": "Sound",
+    "fn": "Pick the sound (PRESETS does the same)."
+   },
+   "knob.k2": {
+    "label": "Eng",
+    "fn": "Engine filter."
+   },
+   "knob.k3": {
+    "label": "Fav",
+    "fn": "Favourites."
+   },
+   "knob.k4": {
+    "label": "List",
+    "fn": "List mode."
+   }
+  },
+  "save-user": {
+   "knob.k1": {
+    "label": "Slot",
+    "fn": "Pick the user slot."
+   },
+   "knob.k2": {
+    "label": "Load",
+    "fn": "Load the slot."
+   },
+   "knob.k3": {
+    "label": "Erase",
+    "fn": "Erase / rename the slot."
+   },
+   "btn.octplus": {
+    "label": "Save",
+    "fn": "OCT+ saves into the slot."
+   }
+  },
+  "save-patterns": {
+   "knob.k4": {
+    "label": "Action",
+    "fn": "Pattern action."
+   }
+  },
+  "save-project": {
+   "knob.k1": {
+    "label": "Slot",
+    "fn": "Pick the project slot."
+   },
+   "knob.k3": {
+    "label": "Action",
+    "fn": "Project action: LOAD / NEW / CLEAR SONG / CLEAR TRACKS."
+   },
+   "btn.octplus": {
+    "label": "Start action",
+    "fn": "OCT+ starts the chosen action."
+   }
+  },
+  "name": {
+   "key.w1": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w2": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w3": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w4": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w5": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w6": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w7": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w8": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w9": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w10": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w11": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w12": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w13": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w14": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w15": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.w16": {
+    "label": "Type letters",
+    "fn": "Type letters, phone-keypad style (two letters per white key)."
+   },
+   "key.b1": {
+    "label": "Cursor",
+    "fn": "Move the name cursor."
+   },
+   "key.b2": {
+    "label": "Space",
+    "fn": "Insert a space."
+   },
+   "key.b3": {
+    "label": "Cursor",
+    "fn": "Move the name cursor."
+   },
+   "key.b4": {
+    "label": "Delete",
+    "fn": "Delete a character."
+   },
+   "key.b5": {
+    "label": "Digits",
+    "fn": "Switch to digits."
+   },
+   "btn.octplus": {
+    "label": "Write",
+    "fn": "OCT+ writes the name."
+   }
+  },
+  "fx-delay": {
+   "knob.k1": {
+    "label": "Send",
+    "fn": "Delay send.",
+    "notes": "Knob position follows the manual's card order."
+   },
+   "knob.k2": {
+    "label": "Time",
+    "fn": "Delay time."
+   },
+   "knob.k3": {
+    "label": "Feedback",
+    "fn": "Delay feedback."
+   },
+   "knob.k4": {
+    "label": "Color",
+    "fn": "Delay colour."
+   }
+  },
+  "fx-reverb": {
+   "knob.k1": {
+    "label": "Send",
+    "fn": "Reverb send.",
+    "notes": "Knob position follows the manual's card order."
+   },
+   "knob.k2": {
+    "label": "Type",
+    "fn": "Reverb type."
+   },
+   "knob.k3": {
+    "label": "Size",
+    "fn": "Reverb size."
+   },
+   "knob.k4": {
+    "label": "Damp",
+    "fn": "Reverb damping."
+   }
+  },
+  "menu": {
+   "enc.algorithm": {
+    "label": "Tab",
+    "fn": "Move between the menu tabs."
+   },
+   "enc.select": {
+    "label": "Tab",
+    "fn": "Move between the menu tabs."
+   },
+   "enc.presets": {
+    "label": "Row",
+    "fn": "Move through the rows of the current tab."
+   },
+   "btn.home": {
+    "label": "Close",
+    "fn": "HOME closes the menu."
+   }
+  },
+  "fx-layer": {
+   "key.w1": {
+    "label": "Repeat 1/8",
+    "fn": "Repeat, 1/8."
+   },
+   "key.w2": {
+    "label": "Repeat 1/16",
+    "fn": "Repeat, 1/16."
+   },
+   "key.w3": {
+    "label": "Repeat 1/32",
+    "fn": "Repeat, 1/32."
+   },
+   "key.w4": {
+    "label": "Reverse",
+    "fn": "Reverse."
+   },
+   "key.w5": {
+    "label": "LPF",
+    "fn": "Low-pass sweep."
+   },
+   "key.w6": {
+    "label": "HPF",
+    "fn": "High-pass sweep."
+   },
+   "key.w7": {
+    "label": "Tape Stop",
+    "fn": "Tape stop."
+   },
+   "key.w8": {
+    "label": "Freeze",
+    "fn": "Freeze."
+   },
+   "key.w9": {
+    "label": "Oct Up",
+    "fn": "Octave up."
+   },
+   "key.w10": {
+    "label": "Oct Dn",
+    "fn": "Octave down."
+   },
+   "key.w11": {
+    "label": "Gate",
+    "fn": "Gate."
+   },
+   "key.w12": {
+    "label": "Dub",
+    "fn": "Dub."
+   },
+   "key.w13": {
+    "label": "Flange",
+    "fn": "Flanger."
+   },
+   "key.w14": {
+    "label": "Vinyl",
+    "fn": "Vinyl."
+   },
+   "key.b1": {
+    "label": "Mute T1",
+    "fn": "Mute track 1."
+   },
+   "key.b2": {
+    "label": "Mute T2",
+    "fn": "Mute track 2."
+   },
+   "key.b3": {
+    "label": "Mute T3",
+    "fn": "Mute track 3."
+   },
+   "key.b4": {
+    "label": "Mute T4",
+    "fn": "Mute track 4."
+   },
+   "key.b5": {
+    "label": "Mute T5",
+    "fn": "Mute track 5."
+   },
+   "key.b6": {
+    "label": "Mute T6",
+    "fn": "Mute track 6."
+   },
+   "knob.k1": {
+    "label": "Filter",
+    "fn": "Performance filter."
+   },
+   "knob.k2": {
+    "label": "Crush",
+    "fn": "Bit crush."
+   },
+   "knob.k3": {
+    "label": "Throw",
+    "fn": "Throw amount."
+   },
+   "knob.k4": {
+    "label": "Depth",
+    "fn": "Effect depth."
+   },
+   "btn.octplus": {
+    "label": "Keep values",
+    "fn": "OCT+ keeps the knob values when the layer closes."
+   }
+  },
+  "glo-layer": {
+   "key.w1": {
+    "label": "Solo T1",
+    "fn": "Solo track 1."
+   },
+   "key.w2": {
+    "label": "Solo T2",
+    "fn": "Solo track 2."
+   },
+   "key.w3": {
+    "label": "Solo T3",
+    "fn": "Solo track 3."
+   },
+   "key.w4": {
+    "label": "Solo T4",
+    "fn": "Solo track 4."
+   },
+   "key.w5": {
+    "label": "Solo T5",
+    "fn": "Solo track 5."
+   },
+   "key.w6": {
+    "label": "Solo T6",
+    "fn": "Solo track 6."
+   },
+   "key.w7": {
+    "label": "All",
+    "fn": "All tracks."
+   },
+   "key.w8": {
+    "label": "Fill",
+    "fn": "Fill."
+   },
+   "key.w9": {
+    "label": "Tap",
+    "fn": "Tap tempo."
+   },
+   "key.b1": {
+    "label": "Mute T1",
+    "fn": "Mute track 1."
+   },
+   "key.b2": {
+    "label": "Mute T2",
+    "fn": "Mute track 2."
+   },
+   "key.b3": {
+    "label": "Mute T3",
+    "fn": "Mute track 3."
+   },
+   "key.b4": {
+    "label": "Mute T4",
+    "fn": "Mute track 4."
+   },
+   "key.b5": {
+    "label": "Mute T5",
+    "fn": "Mute track 5."
+   },
+   "key.b6": {
+    "label": "Mute T6",
+    "fn": "Mute track 6."
+   },
+   "knob.k1": {
+    "label": "Level",
+    "fn": "Level of a track around the selected one."
+   },
+   "knob.k2": {
+    "label": "Level",
+    "fn": "Track level."
+   },
+   "knob.k3": {
+    "label": "Level",
+    "fn": "Track level."
+   },
+   "knob.k4": {
+    "label": "Level",
+    "fn": "Track level."
+   }
+  },
+  "perform": {
+   "key.w1": {
+    "label": "Launch A",
+    "fn": "Launch song entry A."
+   },
+   "key.w2": {
+    "label": "Launch B",
+    "fn": "Launch song entry B."
+   },
+   "key.w3": {
+    "label": "Launch C",
+    "fn": "Launch song entry C."
+   },
+   "key.w4": {
+    "label": "Launch D",
+    "fn": "Launch song entry D."
+   },
+   "key.w5": {
+    "label": "Launch E",
+    "fn": "Launch song entry E."
+   },
+   "key.w6": {
+    "label": "Launch F",
+    "fn": "Launch song entry F."
+   },
+   "key.w7": {
+    "label": "Launch G",
+    "fn": "Launch song entry G."
+   },
+   "key.w8": {
+    "label": "Launch H",
+    "fn": "Launch song entry H."
+   },
+   "key.w9": {
+    "label": "Launch I",
+    "fn": "Launch song entry I."
+   },
+   "key.w10": {
+    "label": "Launch J",
+    "fn": "Launch song entry J."
+   },
+   "key.w11": {
+    "label": "Launch K",
+    "fn": "Launch song entry K."
+   },
+   "key.w12": {
+    "label": "Launch L",
+    "fn": "Launch song entry L."
+   },
+   "key.w13": {
+    "label": "Launch M",
+    "fn": "Launch song entry M."
+   },
+   "key.w14": {
+    "label": "Launch N",
+    "fn": "Launch song entry N."
+   },
+   "key.w15": {
+    "label": "Launch O",
+    "fn": "Launch song entry O."
+   },
+   "key.w16": {
+    "label": "Launch P",
+    "fn": "Launch song entry P."
+   },
+   "key.b1": {
+    "label": "Stage mute T1",
+    "fn": "Stage-mute track 1."
+   },
+   "key.b2": {
+    "label": "Stage mute T2",
+    "fn": "Stage-mute track 2."
+   },
+   "key.b3": {
+    "label": "Stage mute T3",
+    "fn": "Stage-mute track 3."
+   },
+   "key.b4": {
+    "label": "Stage mute T4",
+    "fn": "Stage-mute track 4."
+   },
+   "key.b5": {
+    "label": "Stage mute T5",
+    "fn": "Stage-mute track 5."
+   },
+   "key.b6": {
+    "label": "Stage mute T6",
+    "fn": "Stage-mute track 6."
+   },
+   "knob.k1": {
+    "label": "Cutoff",
+    "fn": "Cutoff throw."
+   },
+   "knob.k2": {
+    "label": "Reverb",
+    "fn": "Reverb throw."
+   },
+   "knob.k3": {
+    "label": "Delay",
+    "fn": "Delay throw."
+   },
+   "knob.k4": {
+    "label": "Dist",
+    "fn": "Distortion throw."
+   },
+   "btn.octplus": {
+    "label": "Keep values",
+    "fn": "OCT+ keeps the knob values when the layer closes."
+   }
+  },
+  "seq-tools": {
+   "key.w1": {
+    "label": "Clear",
+    "fn": "Clear the pattern."
+   },
+   "key.w2": {
+    "label": "Reverse",
+    "fn": "Reverse the pattern."
+   },
+   "key.w3": {
+    "label": "Shift <",
+    "fn": "Shift the pattern left."
+   },
+   "key.w4": {
+    "label": "Shift >",
+    "fn": "Shift the pattern right."
+   },
+   "key.w5": {
+    "label": "Random",
+    "fn": "Randomise."
+   },
+   "key.w6": {
+    "label": "Cook",
+    "fn": "Cook."
+   },
+   "key.w7": {
+    "label": "Beat",
+    "fn": "BEAT (drums)."
+   },
+   "key.w8": {
+    "label": "Euclid",
+    "fn": "Euclidean generator: KNOB 1 = HITS, KNOB 3 = ROTATE, OCT+ applies, OCT− cancels."
+   },
+   "key.w13": {
+    "label": "Double",
+    "fn": "Double the pattern."
+   },
+   "key.w14": {
+    "label": "Half",
+    "fn": "Halve the pattern."
+   },
+   "btn.octminus": {
+    "label": "Restore",
+    "fn": "OCT− restores the track as the layer found it."
+   }
+  },
+  "edit-layer": {
+   "key.w1": {
+    "label": "ANALOG",
+    "fn": "Switch the sound to the ANALOG engine."
+   },
+   "key.w2": {
+    "label": "FM6",
+    "fn": "Switch the sound to the FM6 engine."
+   },
+   "key.w3": {
+    "label": "PHASE",
+    "fn": "Switch the sound to the PHASE engine."
+   },
+   "key.w4": {
+    "label": "LOFI",
+    "fn": "Switch the sound to the LOFI engine."
+   },
+   "key.w5": {
+    "label": "SAMPLE",
+    "fn": "Switch the sound to the SAMPLE engine."
+   },
+   "key.w6": {
+    "label": "VOICE",
+    "fn": "Switch the sound to the VOICE engine."
+   },
+   "key.w7": {
+    "label": "TRIO",
+    "fn": "Switch the sound to the TRIO engine."
+   },
+   "key.w8": {
+    "label": "WHEEL",
+    "fn": "Switch the sound to the WHEEL engine."
+   },
+   "key.w9": {
+    "label": "GRAIN",
+    "fn": "Switch the sound to the GRAIN engine."
+   },
+   "key.w10": {
+    "label": "PHYS",
+    "fn": "Switch the sound to the PHYS engine."
+   },
+   "key.w11": {
+    "label": "NOISE",
+    "fn": "Switch the sound to the NOISE engine."
+   },
+   "key.w12": {
+    "label": "SLICE",
+    "fn": "Switch the sound to the SLICE engine."
+   },
+   "key.w13": {
+    "label": "DRUM",
+    "fn": "Switch the sound to the DRUM engine."
+   },
+   "key.w14": {
+    "label": "DRUM-X",
+    "fn": "Switch the sound to the DRUM-X engine."
+   },
+   "key.w15": {
+    "label": "Init",
+    "fn": "Initialise the sound."
+   },
+   "knob.k1": {
+    "label": "Eng",
+    "fn": "Engine."
+   },
+   "knob.k2": {
+    "label": "No.",
+    "fn": "Sound number."
+   },
+   "knob.k3": {
+    "label": "Fav",
+    "fn": "Favourites."
+   },
+   "btn.octminus": {
+    "label": "Restore sound",
+    "fn": "OCT− restores the sound as the layer found it."
+   }
+  },
+  "sel-layer": {
+   "key.w1": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w2": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w3": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w4": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w5": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w6": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w7": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w8": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w9": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w10": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w11": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w12": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w13": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w14": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w15": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.w16": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.b1": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.b2": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.b3": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.b4": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.b5": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.b6": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.b7": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.b8": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.b9": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.b10": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "key.b11": {
+    "label": "Set root",
+    "fn": "Set the scale root to this key."
+   },
+   "knob.k1": {
+    "label": "Root",
+    "fn": "Scale root."
+   },
+   "knob.k2": {
+    "label": "Scale",
+    "fn": "Scale."
+   },
+   "knob.k3": {
+    "label": "Chord",
+    "fn": "Chord."
+   },
+   "knob.k4": {
+    "label": "Voicing",
+    "fn": "Voicing."
+   },
+   "btn.octminus": {
+    "label": "Restore",
+    "fn": "OCT− restores the settings as the layer found it."
+   }
+  },
+  "rec-layer": {
+   "knob.k1": {
+    "label": "Click",
+    "fn": "Click on/off."
+   },
+   "knob.k2": {
+    "label": "Count-in",
+    "fn": "Count-in."
+   },
+   "knob.k3": {
+    "label": "Click Lvl",
+    "fn": "Click level."
+   },
+   "knob.k4": {
+    "label": "Feel",
+    "fn": "Feel."
+   },
+   "key.w1": {
+    "label": "Clear",
+    "fn": "Hold W1 to clear."
+   },
+   "btn.octminus": {
+    "label": "Restore",
+    "fn": "OCT− restores the settings as the layer found it."
+   }
+  },
+  "free-take": {
+   "knob.k1": {
+    "label": "Guess",
+    "fn": "The guessed loop."
+   },
+   "knob.k2": {
+    "label": "Bars",
+    "fn": "Loop length in bars."
+   },
+   "knob.k3": {
+    "label": "From",
+    "fn": "Loop start."
+   },
+   "knob.k4": {
+    "label": "Tempo",
+    "fn": "Guessed tempo."
+   },
+   "btn.octplus": {
+    "label": "Keep",
+    "fn": "OCT+ keeps the take."
+   },
+   "btn.octminus": {
+    "label": "Restore",
+    "fn": "OCT− restores as before the take."
+   }
+  }
+ }
+}
